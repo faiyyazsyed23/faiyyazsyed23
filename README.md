@@ -1,6 +1,23 @@
-# 💫 About Me:
-i,m Full Stack Developer with hands-on experience in designing, developing, and maintaining<br>responsive web applications. Skilled in both front-end and back-end technologies, including HTML, CSS,<br>JavaScript, ReactJS, Tailwindcss, Node.js, Angular, and MySQL. Adept at collaborating with cross-functional teams, optimizing<br>code performance, and delivering user-friendly, high-quality solutions. Passionate about problem-solving,<br>innovation, and building scalable systems that meet business goals.Experienced Team Leader with a proven record of managing cross-functional teams, driving project<br>success, and maintaining high performance under pressure. Skilled in task delegation, team motivation,<br>and effective communication to achieve organizational goals. Adept at planning, problem-solving, and<br>ensuring quality project delivery within deadlines. Focused on fostering collaboration, improving<br>efficiency, and leading teams to deliver measurable results for both local and international clients.<br>
+# 🚀Career Snapshot: About
+<br>I am Syed Faiyyaz Ali — a Full-Stack Developer, Founder of Wartech Sol, and experienced Team Lead.<br>
 
+<br>I have hands-on experience in designing, developing, and launching end-to-end web applications using React and Node,<br>
+with a strong focus on scalable architecture, efficient database design, and smooth deployment processes.<br>
+I specialize in building high-performance, user-friendly solutions using<br>
+HTML, CSS, JavaScript, ReactJS, Tailwind CSS, Node.js, Angular, and MySQL.<br>
+<br>As a developer, I emphasize clean, maintainable code, optimized performance, and well-structured APIs.<br>
+I enjoy solving complex problems and delivering solutions that align with real business goals.<br>
+I am also experienced in client communication and ensuring project clarity from concept to completion.<br>
+
+<br>As a Founder and Team Lead, I have successfully managed cross-functional teams,<br>
+handled task delegation, motivated team members, and maintained high productivity under pressure.<br>
+I focus on strategic planning, quality assurance, and on-time delivery while fostering a collaborative work environment.<br>
+
+<br>Driven by innovation and continuous learning,<br>
+<br>I am passionate about mentoring developers, building scalable systems,<br>
+<br>and delivering measurable results for both local and international clients.<br>
+
+Let’s build impactful digital solutions together.
 
 ## 🌐 Socials:
 [![Facebook](https://img.shields.io/badge/Facebook-%231877F2.svg?logo=Facebook&logoColor=white)](https://facebook.com/https://www.facebook.com/profile.php?id=61565222614625) [![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/https://www.instagram.com/syedfaiyyazali1234/) [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/https://www.linkedin.com/in/syed-faiyyaz-8aa884326/) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:faiyyazsyed2352008@gmail.com) 
